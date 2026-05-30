@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "type": "Update",
+    "title": "Nieuw politie MDT systeem uitgerold",
+    "body": "Het cs_lawyer_mdt systeem is volledig vernieuwd. Agenten kunnen nu rapporten aanmaken, voertuigen opzoeken en boetes uitschrijven via het nieuwe interface.",
+    "date": "2026-05-28"
+  },
+  {
+    "id": 2,
+    "type": "Evenement",
+    "title": "Zomermarkt dit weekend in de stad",
+    "body": "Dit weekend organiseert de stad een grote zomermarkt op het centrale plein. Er zijn speciale beloningen voor deelname!",
+    "date": "2026-05-27"
+  },
+  {
+    "id": 3,
+    "type": "Patch",
+    "title": "Voertuigschade en economie gebalanceerd",
+    "body": "Na feedback van de community zijn de reparatiekosten en inkomsten van meerdere jobs bijgesteld voor een betere balans.",
+    "date": "2026-05-25"
+  },
+  {
+    "id": 4,
+    "type": "Aankondiging",
+    "title": "Nieuwe whitelist ronde open — solliciteer nu",
+    "body": "De volgende whitelistronde is geopend. Dien je aanvraag in via ons Discord en volg de instructies in het #whitelist kanaal.",
+    "date": "2026-05-22"
+  }
+]
